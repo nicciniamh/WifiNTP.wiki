@@ -26,4 +26,4 @@ WiFiNTP Library GitHub Page
 
 
 
-EDIT: Please note the actual UDP NTP Code I used is by  [Michael Margolis](http://www.gv.com/team/michael-margolis/) and  [Tom Igoe](http://www.tigoe.net) in the Arduino WiFi library. That code states it is public domain. Thanks, guys! 
+Please note the actual UDP NTP Code I used is by  [Michael Margolis](http://www.gv.com/team/michael-margolis/) and  [Tom Igoe](http://www.tigoe.net) in the Arduino WiFi library. That code states it is public domain. Thanks, guys! 
